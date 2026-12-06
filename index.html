@@ -281,10 +281,12 @@ footer a:hover{color:var(--white)}
   .card.wide{grid-column:span 2}
   nav.links{display:none}
   .burger{display:block}
-  nav.links.open{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--white);flex-direction:column;padding:1.2rem 4vw;gap:1rem;box-shadow:var(--shadow)}
+  nav.links.open{display:flex;position:absolute;top:100%;left:0;right:0;background:#fffdf7;flex-direction:column;padding:1.2rem 4vw;gap:1rem;box-shadow:0 24px 40px -20px rgba(8,63,66,.45);border-top:1px solid rgba(13,99,103,.12);z-index:80}
   .nav-cta{display:none}
 }
 @media(max-width:640px){
+  body{padding-bottom:92px}
+  footer{padding-bottom:3.2rem}
   .exp-grid,.stay-grid,.around{grid-template-columns:1fr}
   .photo-stack img:last-child{position:static;width:100%;margin-top:.8rem;border:0}
   .foot-grid{grid-template-columns:1fr}
@@ -387,10 +389,10 @@ footer a:hover{color:var(--white)}
           <div class="field" style="margin-top:0">
             <label for="arrivee">Arrivée prévue</label>
             <select id="arrivee">
-              <option>Matin (8h – 11h)</option>
-              <option>Midi (11h – 14h)</option>
-              <option>Après-midi (14h – 17h)</option>
-              <option>Soirée (17h – 22h)</option>
+              <option>Matin, 8h–11h</option>
+              <option>Midi, 11h–14h</option>
+              <option>Après-midi, 14h–17h</option>
+              <option>Soirée, 17h–22h</option>
             </select>
           </div>
         </div>
@@ -435,7 +437,7 @@ footer a:hover{color:var(--white)}
     <div class="sec-head reveal">
       <div>
         <p class="eyebrow">Sur place</p>
-        <h2>Une journée, <em>huit façons</em> d’en profiter</h2>
+        <h2>Une journée, <em>six façons</em> d’en profiter</h2>
       </div>
     </div>
     <div class="exp-grid">
@@ -667,7 +669,7 @@ footer a:hover{color:var(--white)}
       </div>
       <div>
         <h5>Contact</h5>
-        <p><a href="tel:+22678080193">+226 78 08 01 93</a><br><a href="tel:+22625658069">+226 25 65 80 69</a><br>Route de Ziniaré, Loumbila</p>
+        <p><a href="tel:+22678080193">+226 78 08 01 93</a><br><a href="tel:+22625658069">+226 25 65 80 69</a><br><a href="tel:+22670370659">+226 70 37 06 59</a><br>Route de Ziniaré, Loumbila</p>
       </div>
     </div>
     <div class="foot-bottom">
@@ -709,13 +711,15 @@ footer a:hover{color:var(--white)}
   // composeur
   var chips=[].slice.call(document.querySelectorAll('#chips .chip'));
   var recap=document.getElementById('recap'),send=document.getElementById('sendDay');
+  var MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+  function fmt(v){if(!v) return 'à préciser';var p=v.split('-');return parseInt(p[2],10)+' '+MOIS[parseInt(p[1],10)-1]+' '+p[0];}
   function compose(){
     var acts=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true';}).map(function(c){return c.dataset.v;});
     var a=document.getElementById('adultes').value, e=document.getElementById('enfants').value;
     var date=document.getElementById('date').value, arr=document.getElementById('arrivee').value;
     var people=a+' adulte'+(a==='1'?'':'s')+(e!=='0'?' et '+e+' enfant'+(e==='1'?'':'s'):'');
     var txt='Bonjour, je souhaite organiser une journée à Loumbila Beach.\n'+
-      'Date : '+(date? date.split('-').reverse().join('/') : 'à préciser')+'\n'+
+      'Date : '+fmt(date)+'\n'+
       'Arrivée : '+arr+'\n'+
       'Personnes : '+people+'\n'+
       'Au programme : '+(acts.length? acts.join(', ') : 'à définir ensemble');

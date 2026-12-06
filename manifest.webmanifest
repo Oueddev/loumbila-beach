@@ -1,0 +1,12 @@
+{
+  "name": "Loumbila Beach — la plage de Ouagadougou",
+  "short_name": "Loumbila Beach",
+  "description": "Piscine, plage, base nautique, restaurant et chambres au bord du barrage de Loumbila.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fcf5e8",
+  "theme_color": "#0f6e72",
+  "icons": [
+    {"src": "img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}

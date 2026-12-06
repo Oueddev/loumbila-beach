@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loumbila Beach — Le lac, la piscine et les paillotes à 20 km de Ouagadougou</title>
+<meta name="description" content="Loumbila Beach : complexe balnéaire au bord du barrage de Loumbila. Piscine, plage, jet-ski, kayak, bateau, restaurant, aire de jeux pour enfants et une trentaine de chambres. À 20 km de Ouagadougou, route de Ziniaré.">
+<meta name="theme-color" content="#0f6e72">
+<link rel="canonical" href="https://oueddev.github.io/loumbila-beach/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Loumbila Beach — la plage de Ouagadougou">
+<meta property="og:description" content="Piscine, plage au bord du lac, jet-ski, kayak, paillotes et chambres. Ouvert 7j/7 de 7h à 23h.">
+<meta property="og:image" content="https://oueddev.github.io/loumbila-beach/img/hero.jpg">
+<meta property="og:url" content="https://oueddev.github.io/loumbila-beach/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Resort",
+  "name":"Loumbila Beach",
+  "description":"Complexe balnéaire et hôtel au bord du barrage de Loumbila, à 20 km de Ouagadougou : piscine, plage, base nautique, restaurant, aire de jeux et hébergement.",
+  "address":{"@type":"PostalAddress","streetAddress":"Route de Ziniaré (RN3)","addressLocality":"Loumbila","addressRegion":"Plateau-Central","addressCountry":"BF"},
+  "telephone":["+22678080193","+22625658069"],
+  "openingHours":"Mo-Su 07:00-23:00",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.1","reviewCount":"870","bestRating":"5"},
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"Piscine","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Restaurant","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Bar","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Wi-Fi","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Parking gratuit","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Base nautique","value":true}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#10393c;
+  --ink-soft:#2c5a5d;
+  --lagoon-900:#083f42;
+  --lagoon-700:#0d6367;
+  --lagoon-500:#15928f;
+  --lagoon-300:#7fc9c3;
+  --foam:#d6ece7;
+  --foam-2:#eaf6f3;
+  --sand:#fcf5e8;
+  --sand-2:#f2e4c9;
+  --clay:#c98d4e;
+  --white:#fffdf7;
+  --radius:26px;
+  --shadow:0 24px 60px -32px rgba(8,63,66,.45);
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--sand);
+  line-height:1.6;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+/* lente dérive des couleurs */
+body::before{
+  content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(38% 42% at 18% 12%, rgba(127,201,195,.55), transparent 70%),
+    radial-gradient(34% 40% at 82% 26%, rgba(21,146,143,.32), transparent 72%),
+    radial-gradient(46% 46% at 60% 92%, rgba(242,228,201,.85), transparent 70%);
+  animation:derive 46s ease-in-out infinite alternate;
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(252,245,232,.15),rgba(252,245,232,.72) 55%,rgba(252,245,232,.9));
+}
+@keyframes derive{
+  0%{transform:translate3d(0,0,0) scale(1)}
+  50%{transform:translate3d(3%,-2%,0) scale(1.06)}
+  100%{transform:translate3d(-3%,3%,0) scale(1.02)}
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.02em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.eyebrow{font-family:var(--sans);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--lagoon-700);font-weight:600}
+.lead{font-size:1.08rem;color:var(--ink-soft);max-width:56ch}
+
+/* ---------- barre d'info ---------- */
+.topbar{background:var(--lagoon-900);color:var(--foam-2);font-size:.78rem;letter-spacing:.06em}
+.topbar .wrap{display:flex;gap:1.4rem;justify-content:center;align-items:center;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.92;display:inline-flex;align-items:center;gap:.45rem}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--lagoon-300)}
+
+/* ---------- nav ---------- */
+header.nav{position:sticky;top:0;z-index:60;background:rgba(252,245,232,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(13,99,103,.12);transition:box-shadow .3s}
+header.nav.scrolled{box-shadow:0 10px 30px -22px rgba(8,63,66,.6)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.brand{display:flex;align-items:center;gap:.7rem}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{font-family:var(--serif);font-size:1.16rem;font-weight:600;letter-spacing:-.02em;display:block;line-height:1.05}
+.brand small{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--lagoon-700)}
+nav.links{display:flex;gap:1.5rem;font-size:.9rem;font-weight:400}
+nav.links a{position:relative;padding:.2rem 0;color:var(--ink-soft)}
+nav.links a::after{content:"";position:absolute;left:0;bottom:-2px;height:1.5px;width:0;background:var(--lagoon-500);transition:width .35s ease}
+nav.links a:hover::after,nav.links a:focus-visible::after{width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--sans);font-weight:500;font-size:.9rem;padding:.85rem 1.5rem;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .3s,background .3s,color .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--lagoon-700);color:#fff;box-shadow:0 16px 30px -18px rgba(13,99,103,.9)}
+.btn-primary:hover{background:var(--lagoon-500)}
+.btn-ghost{border-color:rgba(13,99,103,.35);color:var(--lagoon-900);background:rgba(255,253,247,.5)}
+.btn-ghost:hover{background:var(--white)}
+.btn-sand{background:var(--sand-2);color:var(--lagoon-900)}
+.btn-sm{padding:.62rem 1.15rem;font-size:.82rem}
+.burger{display:none;background:none;border:none;cursor:pointer;padding:.4rem}
+.burger span{display:block;width:24px;height:2px;background:var(--lagoon-900);margin:5px 0;transition:.3s}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(1.4rem,4vw,3rem) 0 0}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(1rem,3vw,2.6rem);align-items:end}
+.hero-copy{padding-bottom:clamp(1.5rem,4vw,3.2rem)}
+.hero h1{font-size:clamp(2.5rem,6.2vw,4.6rem);margin:.7rem 0 1.1rem;font-weight:500}
+.hero h1 em{font-style:italic;color:var(--lagoon-700);font-weight:300}
+.hero p.lead{margin-bottom:1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-media{position:relative;border-radius:180px 180px var(--radius) var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/4.6}
+.hero-media img{width:100%;height:100%;object-fit:cover;animation:slowzoom 26s ease-in-out infinite alternate}
+@keyframes slowzoom{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+.hero-badge{position:absolute;left:1rem;bottom:1rem;background:rgba(255,253,247,.94);border-radius:18px;padding:.7rem .95rem;display:flex;align-items:center;gap:.65rem;backdrop-filter:blur(6px);box-shadow:0 14px 30px -20px rgba(8,63,66,.7)}
+.hero-badge b{font-family:var(--serif);font-size:1.25rem;display:block;line-height:1}
+.hero-badge span{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--lagoon-700)}
+.stars{color:var(--clay);letter-spacing:.1em;font-size:.8rem}
+.wave{display:block;width:100%;height:70px;margin-top:-1px}
+
+/* ---------- chiffres ---------- */
+.stats{margin-top:-1px;background:linear-gradient(180deg,var(--lagoon-700),var(--lagoon-900));color:var(--foam-2)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;padding:1.9rem 0}
+.stat b{font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.2rem);display:block;line-height:1.05}
+.stat span{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.stat+.stat{border-left:1px solid rgba(214,236,231,.25);padding-left:1.2rem}
+@media(max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr;gap:1.4rem}.stat+.stat{border-left:0;padding-left:0}.stat:nth-child(even){border-left:1px solid rgba(214,236,231,.25);padding-left:1rem}}
+
+/* ---------- sections ---------- */
+section{padding:clamp(3.4rem,7vw,6rem) 0;position:relative}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:2.4rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.9rem,4.2vw,3.1rem);max-width:22ch}
+.sec-head h2 em{font-style:italic;color:var(--lagoon-700);font-weight:300}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* composeur */
+.composer{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(1.3rem,3vw,2.4rem);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);border:1px solid rgba(13,99,103,.1)}
+.composer h3{font-size:1.5rem;margin-bottom:.4rem}
+.field{margin-top:1rem}
+.field label{display:block;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lagoon-700);font-weight:600;margin-bottom:.4rem}
+.field input,.field select,.field textarea{width:100%;font-family:var(--sans);font-size:.95rem;padding:.8rem .95rem;border:1px solid rgba(13,99,103,.22);border-radius:14px;background:var(--sand);color:var(--ink);outline:none;transition:border .2s,box-shadow .2s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--lagoon-500);box-shadow:0 0 0 3px rgba(21,146,143,.14)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
+.chip{font-size:.82rem;padding:.5rem 1rem;border-radius:999px;border:1px solid rgba(13,99,103,.25);background:var(--sand);cursor:pointer;transition:.25s;user-select:none}
+.chip[aria-pressed="true"]{background:var(--lagoon-700);color:#fff;border-color:var(--lagoon-700)}
+.chip:hover{border-color:var(--lagoon-500)}
+.summary{background:linear-gradient(160deg,var(--foam-2),var(--sand-2));border-radius:20px;padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem}
+.summary .line{font-size:.9rem;color:var(--ink-soft)}
+.summary strong{font-family:var(--serif);font-size:1.1rem;color:var(--lagoon-900)}
+.note{font-size:.72rem;color:var(--ink-soft);opacity:.85}
+
+/* expériences */
+.exp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--white);box-shadow:0 18px 40px -30px rgba(8,63,66,.7);transition:transform .4s,box-shadow .4s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -34px rgba(8,63,66,.8)}
+.card img{aspect-ratio:4/3;width:100%;object-fit:cover;transition:transform .8s}
+.card:hover img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.25rem 1.4rem}
+.card-body h3{font-size:1.22rem;margin-bottom:.35rem}
+.card-body p{font-size:.9rem;color:var(--ink-soft)}
+.tag{position:absolute;top:.85rem;left:.85rem;background:rgba(255,253,247,.94);color:var(--lagoon-900);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;padding:.35rem .7rem;border-radius:999px;font-weight:600}
+.card.wide{grid-column:span 2}
+.card.wide img{aspect-ratio:16/8}
+
+/* table */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3.4rem);align-items:center}
+.photo-stack{position:relative}
+.photo-stack img:first-child{border-radius:var(--radius);box-shadow:var(--shadow)}
+.photo-stack img:last-child{position:absolute;width:46%;right:-6%;bottom:-10%;border-radius:20px;border:6px solid var(--sand);box-shadow:var(--shadow)}
+.menu-list{list-style:none;margin-top:1.4rem;display:grid;gap:.75rem}
+.menu-list li{display:flex;gap:.8rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.menu-list svg{flex:none;margin-top:.2rem}
+.pill-note{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.4rem;background:var(--foam);border-radius:999px;padding:.5rem 1rem;font-size:.8rem;color:var(--lagoon-900)}
+
+/* séjour */
+.stay{background:linear-gradient(170deg,var(--foam-2),var(--sand));}
+.stay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.amenity{background:var(--white);border-radius:20px;padding:1.2rem;border:1px solid rgba(13,99,103,.1)}
+.amenity h4{font-family:var(--sans);font-size:.95rem;font-weight:600;margin-bottom:.2rem}
+.amenity p{font-size:.86rem;color:var(--ink-soft)}
+
+/* événements */
+.event{background:var(--lagoon-900);color:var(--foam-2);border-radius:calc(var(--radius) + 6px);padding:clamp(1.5rem,4vw,3rem);display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:start;overflow:hidden;position:relative}
+.event::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(127,201,195,.28),transparent 65%);right:-160px;top:-200px;animation:derive 38s ease-in-out infinite alternate}
+.event h2{color:var(--white);font-size:clamp(1.8rem,3.6vw,2.8rem)}
+.event p{color:rgba(234,246,243,.82);margin-top:.9rem}
+.event .field label{color:var(--lagoon-300)}
+.event .field input,.event .field select,.event .field textarea{background:rgba(255,253,247,.08);border-color:rgba(214,236,231,.3);color:var(--foam-2)}
+.event form{position:relative;z-index:1}
+
+/* galerie */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.gallery{columns:3;column-gap:.9rem}
+.gallery figure{break-inside:avoid;margin:0 0 .9rem;border-radius:18px;overflow:hidden;position:relative;cursor:zoom-in;box-shadow:0 16px 34px -28px rgba(8,63,66,.8)}
+.gallery img{width:100%;transition:transform .7s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .9rem .7rem;font-size:.78rem;color:#fff;background:linear-gradient(transparent,rgba(8,63,66,.72));opacity:0;transition:opacity .3s}
+.gallery figure:hover figcaption{opacity:1}
+@media(max-width:900px){.gallery{columns:2}}
+@media(max-width:560px){.gallery{columns:1}}
+
+/* vidéos */
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.vid{border-radius:var(--radius);overflow:hidden;background:var(--lagoon-900);position:relative;box-shadow:var(--shadow)}
+.vid video{width:100%;display:block}
+.vid span{position:absolute;left:1rem;bottom:.9rem;color:#fff;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(8,63,66,.55);padding:.35rem .75rem;border-radius:999px;backdrop-filter:blur(4px)}
+
+/* autour */
+.around{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.around a{background:var(--white);border-radius:20px;padding:1.3rem;border:1px solid rgba(13,99,103,.12);transition:.3s;display:block}
+.around a:hover{background:var(--foam-2);transform:translateY(-4px)}
+.around h4{font-size:1.05rem;margin-bottom:.25rem}
+.around p{font-size:.85rem;color:var(--ink-soft)}
+.around small{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lagoon-700)}
+
+/* faq */
+.faq{max-width:840px;margin-inline:auto}
+details{background:var(--white);border-radius:16px;padding:1.05rem 1.2rem;margin-bottom:.7rem;border:1px solid rgba(13,99,103,.12)}
+details summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-family:var(--serif);font-size:1.3rem;color:var(--lagoon-500);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:.7rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* contact */
+.contact{background:linear-gradient(200deg,var(--sand-2),var(--foam));}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem)}
+.contacts{display:grid;gap:.9rem;margin-top:1.3rem}
+.contact-row{display:flex;gap:.9rem;align-items:center;background:var(--white);border-radius:16px;padding:.9rem 1.1rem;border:1px solid rgba(13,99,103,.1)}
+.contact-row svg{flex:none}
+.contact-row b{display:block;font-size:.9rem;font-weight:600}
+.contact-row a,.contact-row span{font-size:.9rem;color:var(--ink-soft)}
+.map{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:340px;border:1px solid rgba(13,99,103,.12)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:saturate(.9)}
+
+/* footer */
+footer{background:var(--lagoon-900);color:rgba(234,246,243,.72);padding:3rem 0 2rem;font-size:.85rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h5{color:var(--white);font-family:var(--serif);font-size:1.05rem;font-weight:500;margin-bottom:.7rem}
+footer a:hover{color:var(--white)}
+.foot-bottom{border-top:1px solid rgba(214,236,231,.18);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.76rem}
+
+/* actions fixes */
+.float{position:fixed;right:1rem;bottom:1rem;z-index:70;display:flex;flex-direction:column;gap:.6rem}
+.float a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;box-shadow:0 14px 30px -14px rgba(8,63,66,.9);transition:transform .2s}
+.float a:hover{transform:scale(1.07)}
+.float .wa{background:#25D366}
+.float .tel{background:var(--lagoon-700)}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(8,40,42,.92);display:none;place-items:center;z-index:100;padding:2rem}
+.lb.open{display:grid}
+.lb img{max-width:94vw;max-height:86vh;border-radius:16px}
+.lb button{position:absolute;top:1.2rem;right:1.2rem;background:rgba(255,253,247,.15);border:0;color:#fff;font-size:1.4rem;width:44px;height:44px;border-radius:50%;cursor:pointer}
+
+@media(max-width:1000px){
+  .hero-grid,.split,.composer,.event,.contact-grid,.vids{grid-template-columns:1fr}
+  .hero-media{aspect-ratio:16/11;border-radius:var(--radius)}
+  .exp-grid,.stay-grid,.around{grid-template-columns:1fr 1fr}
+  .card.wide{grid-column:span 2}
+  nav.links{display:none}
+  .burger{display:block}
+  nav.links.open{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--white);flex-direction:column;padding:1.2rem 4vw;gap:1rem;box-shadow:var(--shadow)}
+  .nav-cta{display:none}
+}
+@media(max-width:640px){
+  .exp-grid,.stay-grid,.around{grid-template-columns:1fr}
+  .photo-stack img:last-child{position:static;width:100%;margin-top:.8rem;border:0}
+  .foot-grid{grid-template-columns:1fr}
+  .float{bottom:.8rem;right:.8rem}
+  section{padding:2.8rem 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Loumbila · Route de Ziniaré (RN3)</span><span class="dot"></span>
+    <span>À 20 km de Ouagadougou</span><span class="dot"></span>
+    <span>Ouvert 7j/7 · 7h – 23h</span>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Loumbila Beach, accueil">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" stroke="#0d6367" stroke-width="1.6"/>
+        <path d="M11 28c4-3 8-3 12 0s8 3 14 0" stroke="#15928f" stroke-width="2" stroke-linecap="round"/>
+        <path d="M11 34c4-3 8-3 12 0s8 3 14 0" stroke="#7fc9c3" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="31" cy="16" r="4" fill="#c98d4e"/>
+      </svg>
+      <span><b>Loumbila Beach</b><small>La plage de Ouaga</small></span>
+    </a>
+    <nav class="links" id="menu">
+      <a href="#journee">Composer ma journée</a>
+      <a href="#experiences">Expériences</a>
+      <a href="#table">La table</a>
+      <a href="#sejour">Séjour</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="https://wa.me/22678080193?text=Bonjour%2C%20je%20souhaite%20pr%C3%A9parer%20une%20visite%20%C3%A0%20Loumbila%20Beach." target="_blank" rel="noopener">Réserver sur WhatsApp</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Complexe balnéaire · Barrage de Loumbila</p>
+      <h1>Le lac, la piscine,<br>les paillotes :<br><em>votre dimanche</em> à 20 km.</h1>
+      <p class="lead">Une eau calme au bout de la route de Ziniaré, des transats sous les palmiers, un jet-ski qui file au large et une paillote où l’on mange à l’ombre. Loumbila Beach, c’est la journée de repos que l’on cherche tous en sortant de Ouagadougou.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#journee">Composer ma journée</a>
+        <a class="btn btn-ghost" href="tel:+22678080193">Appeler la réception</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="img/hero.jpg" alt="Piscine de Loumbila Beach avec ses transats et ses parasols, bordée de palmiers" fetchpriority="high">
+      <div class="hero-badge">
+        <div><span>Google</span><b>4,1<span style="font-size:.7rem;opacity:.6">/5</span></b></div>
+        <div><div class="stars">★★★★☆</div><span style="font-size:.68rem">870 avis</span></div>
+      </div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 55c160-34 320-34 480 0s320 34 480 0 320-34 480 0v35H0z" fill="#0d6367"/>
+  </svg>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>2 ha</b><span>au bord de l’eau</span></div>
+    <div class="stat"><b>30</b><span>chambres &amp; bungalows</span></div>
+    <div class="stat"><b>7h – 23h</b><span>tous les jours</span></div>
+    <div class="stat"><b>20 km</b><span>de Ouagadougou</span></div>
+  </div>
+</div>
+
+<section id="journee">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Préparer sa venue</p>
+        <h2>Composez votre journée, <em>nous préparons le reste</em></h2>
+      </div>
+      <p class="lead" style="max-width:34ch">Choisissez la date, le nombre de personnes et ce que vous voulez faire. Le message part directement sur le WhatsApp de l’accueil, déjà rédigé.</p>
+    </div>
+
+    <div class="composer reveal">
+      <div>
+        <h3>Ma journée au bord du lac</h3>
+        <p class="note">Aucun paiement en ligne : la réception confirme la disponibilité et les tarifs du jour.</p>
+        <div class="row2" style="margin-top:1rem">
+          <div class="field" style="margin-top:0">
+            <label for="date">Date de visite</label>
+            <input type="date" id="date">
+          </div>
+          <div class="field" style="margin-top:0">
+            <label for="arrivee">Arrivée prévue</label>
+            <select id="arrivee">
+              <option>Matin (8h – 11h)</option>
+              <option>Midi (11h – 14h)</option>
+              <option>Après-midi (14h – 17h)</option>
+              <option>Soirée (17h – 22h)</option>
+            </select>
+          </div>
+        </div>
+        <div class="row2" style="margin-top:0">
+          <div class="field">
+            <label for="adultes">Adultes</label>
+            <select id="adultes"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10+</option></select>
+          </div>
+          <div class="field">
+            <label for="enfants">Enfants</label>
+            <select id="enfants"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select>
+          </div>
+        </div>
+        <div class="field">
+          <label>Ce que je veux faire</label>
+          <div class="chips" id="chips">
+            <button class="chip" aria-pressed="false" data-v="piscine">Piscine</button>
+            <button class="chip" aria-pressed="false" data-v="plage et baignade">Plage</button>
+            <button class="chip" aria-pressed="false" data-v="restaurant">Restaurant</button>
+            <button class="chip" aria-pressed="false" data-v="jet-ski">Jet-ski</button>
+            <button class="chip" aria-pressed="false" data-v="kayak">Kayak</button>
+            <button class="chip" aria-pressed="false" data-v="balade en bateau">Balade en bateau</button>
+            <button class="chip" aria-pressed="false" data-v="aire de jeux enfants">Aire de jeux</button>
+            <button class="chip" aria-pressed="false" data-v="chambre pour la nuit">Dormir sur place</button>
+          </div>
+        </div>
+      </div>
+      <div class="summary">
+        <div>
+          <p class="eyebrow" style="margin-bottom:.5rem">Votre demande</p>
+          <p class="line" id="recap">2 adultes · piscine · restaurant</p>
+          <p class="line" style="margin-top:.6rem;font-size:.82rem">La réception vous répond avec les disponibilités, l’accès piscine et les formules du week-end.</p>
+        </div>
+        <a class="btn btn-primary" id="sendDay" href="#" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiences">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Sur place</p>
+        <h2>Une journée, <em>huit façons</em> d’en profiter</h2>
+      </div>
+    </div>
+    <div class="exp-grid">
+      <article class="card wide reveal">
+        <span class="tag">Le plus demandé</span>
+        <img src="img/piscine.jpg" alt="La grande piscine de Loumbila Beach et ses transats bleus" loading="lazy">
+        <div class="card-body"><h3>La piscine et la plage</h3><p>Deux bassins, des transats à l’ombre des parasols, et la plage aménagée qui descend vers le lac. C’est là que les familles passent l’après-midi.</p></div>
+      </article>
+      <article class="card reveal">
+        <img src="img/jetski.jpg" alt="Jet-ski lancé sur le lac de Loumbila" loading="lazy">
+        <div class="card-body"><h3>Jet-ski &amp; bateau</h3><p>La base nautique du complexe propose jet-ski, kayak et balades en bateau sur le barrage.</p></div>
+      </article>
+      <article class="card reveal">
+        <img src="img/kayak.jpg" alt="Kayaks alignés sur leur râtelier devant le lac" loading="lazy">
+        <div class="card-body"><h3>Kayak en famille</h3><p>Une eau plate, un lac sans vagues : la sortie la plus simple pour initier les enfants.</p></div>
+      </article>
+      <article class="card reveal">
+        <img src="img/paillote.jpg" alt="Paillote au toit de chaume du restaurant de Loumbila Beach" loading="lazy">
+        <div class="card-body"><h3>Les paillotes</h3><p>Déjeuner au frais, sous le chaume, à quelques mètres de l’eau.</p></div>
+      </article>
+      <article class="card reveal">
+        <img src="img/jeux.jpg" alt="Aire de jeux et manèges pour enfants" loading="lazy">
+        <div class="card-body"><h3>L’aire de jeux</h3><p>Structures gonflables, toboggan et espace enfants : ils ne restent pas assis longtemps.</p></div>
+      </article>
+      <article class="card wide reveal">
+        <img src="img/ponton.jpg" alt="Ponton et pavillon sur pilotis au bord du lac de Loumbila" loading="lazy">
+        <div class="card-body"><h3>Le ponton, au coucher du soleil</h3><p>La lumière tombe sur le lac, le vent se lève : le meilleur moment de la journée, et le plus photographié.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="table" style="background:linear-gradient(180deg,var(--foam-2),var(--sand))">
+  <div class="wrap split">
+    <div class="photo-stack reveal">
+      <img src="img/restaurant.jpg" alt="Salle du restaurant sous paillote à Loumbila Beach" loading="lazy">
+      <img src="img/plage.jpg" alt="Vue du lac depuis les rives de Loumbila Beach" loading="lazy">
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">La table</p>
+      <h2 style="font-size:clamp(1.9rem,4vw,2.9rem);margin:.5rem 0 1rem">Manger les pieds <em>dans le sable</em></h2>
+      <p class="lead">Cuisine burkinabè et plats internationaux, servis en salle, sous les paillotes ou en terrasse face au lac. Le bar reste ouvert toute la journée.</p>
+      <ul class="menu-list">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="#15928f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Grillades et plats du terroir à la carte</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="#15928f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Buffet du week-end, servi à midi</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="#15928f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Menu enfants et espace jeux à proximité</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="#15928f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Bar, cocktails et boissons fraîches jusqu’au soir</li>
+      </ul>
+      <p class="pill-note">Les cartes et formules évoluent : demandez la carte du jour à la réception.</p>
+      <div style="margin-top:1.4rem"><a class="btn btn-primary" href="https://wa.me/22678080193?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20table%20au%20restaurant%20de%20Loumbila%20Beach." target="_blank" rel="noopener">Réserver une table</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="sejour" class="stay">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Dormir sur place</p>
+        <h2>Rester le soir, <em>partir le lendemain</em></h2>
+      </div>
+      <p class="lead" style="max-width:34ch">Une trentaine de chambres et de bungalows dans l’enceinte du complexe, à deux pas de la piscine et du lac.</p>
+    </div>
+    <div class="stay-grid">
+      <div class="amenity reveal"><h4>Chambres &amp; bungalows</h4><p>Une trentaine de chambres, dont des bungalows répartis dans le jardin.</p></div>
+      <div class="amenity reveal"><h4>Petit-déjeuner</h4><p>Servi sur place, en salle ou en terrasse, avant l’ouverture de la piscine.</p></div>
+      <div class="amenity reveal"><h4>Piscine incluse</h4><p>Accès à la piscine et aux espaces de détente pendant le séjour.</p></div>
+      <div class="amenity reveal"><h4>Wi-Fi &amp; parking</h4><p>Wi-Fi dans les espaces communs et parking privé gratuit.</p></div>
+      <div class="amenity reveal"><h4>Arrivée / départ</h4><p>Arrivée à partir de 14h, départ jusqu’à 12h. Réception ouverte 24h/24.</p></div>
+      <div class="amenity reveal"><h4>Sur demande</h4><p>Chambre familiale, lit supplémentaire, dîner tardif : à préciser à la réservation.</p></div>
+    </div>
+    <div style="margin-top:1.6rem" class="reveal"><a class="btn btn-primary" href="https://wa.me/22678080193?text=Bonjour%2C%20je%20souhaite%20conna%C3%AEtre%20les%20disponibilit%C3%A9s%20et%20les%20tarifs%20des%20chambres%20de%20Loumbila%20Beach." target="_blank" rel="noopener">Demander les disponibilités</a></div>
+  </div>
+</section>
+
+<section id="groupes">
+  <div class="wrap">
+    <div class="event reveal">
+      <div>
+        <p class="eyebrow" style="color:var(--lagoon-300)">Groupes &amp; événements</p>
+        <h2>Anniversaires, séminaires,<br>sorties d’entreprise</h2>
+        <p>Le complexe privatise des espaces en bord de lac : paillotes, terrasse, pelouse et piscine. Un devis est établi selon le nombre de personnes, la formule choisie et les activités.</p>
+        <p style="margin-top:1rem;font-size:.84rem;opacity:.8">Réponse par téléphone ou WhatsApp, du lundi au dimanche.</p>
+      </div>
+      <form id="eventForm">
+        <div class="row2">
+          <div class="field" style="margin-top:0"><label for="evType">Type d’événement</label>
+            <select id="evType"><option>Anniversaire</option><option>Séminaire d’entreprise</option><option>Sortie d’équipe</option><option>Repas de famille</option><option>Mariage / fiançailles</option><option>Autre</option></select>
+          </div>
+          <div class="field" style="margin-top:0"><label for="evDate">Date souhaitée</label><input type="date" id="evDate"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="evPeople">Nombre de personnes</label><input type="number" id="evPeople" min="1" placeholder="40"></div>
+          <div class="field"><label for="evName">Votre nom</label><input type="text" id="evName" placeholder="Nom et prénom"></div>
+        </div>
+        <div class="field"><label for="evMsg">Précisions</label><textarea id="evMsg" rows="3" placeholder="Ce que vous souhaitez organiser"></textarea></div>
+        <button class="btn btn-sand" type="submit" style="margin-top:1rem;width:100%">Envoyer la demande de devis</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow">Galerie</p><h2>Le lieu, <em>sans filtre</em></h2></div>
+      <p class="lead" style="max-width:32ch">Photos du complexe : piscine, paillotes, lac, base nautique et espaces enfants.</p>
+    </div>
+    <div class="filters" id="filters">
+      <button class="chip" aria-pressed="true" data-f="tout">Tout</button>
+      <button class="chip" aria-pressed="false" data-f="piscine">Piscine</button>
+      <button class="chip" aria-pressed="false" data-f="lac">Lac</button>
+      <button class="chip" aria-pressed="false" data-f="resto">Restaurant</button>
+      <button class="chip" aria-pressed="false" data-f="hotel">Hébergement</button>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure data-cat="piscine"><img src="img/piscine.jpg" alt="Piscine et transats" loading="lazy"><figcaption>La piscine, côté transats</figcaption></figure>
+      <figure data-cat="lac"><img src="img/plage.jpg" alt="Le lac de Loumbila" loading="lazy"><figcaption>Le lac, vu de la berge</figcaption></figure>
+      <figure data-cat="resto"><img src="img/paillote.jpg" alt="Paillote du restaurant" loading="lazy"><figcaption>Déjeuner sous la paillote</figcaption></figure>
+      <figure data-cat="lac"><img src="img/jetski.jpg" alt="Jet-ski sur le lac" loading="lazy"><figcaption>Jet-ski sur le barrage</figcaption></figure>
+      <figure data-cat="lac"><img src="img/kayak.jpg" alt="Kayaks" loading="lazy"><figcaption>Kayaks à disposition</figcaption></figure>
+      <figure data-cat="hotel"><img src="img/facade.jpg" alt="Bâtiment des chambres" loading="lazy"><figcaption>Le bâtiment des chambres</figcaption></figure>
+      <figure data-cat="lac"><img src="img/ponton.jpg" alt="Ponton sur le lac" loading="lazy"><figcaption>Le ponton au bord de l’eau</figcaption></figure>
+      <figure data-cat="resto"><img src="img/restaurant.jpg" alt="Salle du restaurant" loading="lazy"><figcaption>La salle, ouverte sur le jardin</figcaption></figure>
+      <figure data-cat="piscine"><img src="img/piscine2.jpg" alt="Second bassin" loading="lazy"><figcaption>Le bassin côté plage</figcaption></figure>
+      <figure data-cat="lac"><img src="img/lac2.jpg" alt="Vue du lac au coucher du soleil" loading="lazy"><figcaption>Fin de journée sur le lac</figcaption></figure>
+      <figure data-cat="hotel"><img src="img/chambre.jpg" alt="Chambre" loading="lazy"><figcaption>Une chambre côté jardin</figcaption></figure>
+      <figure data-cat="resto"><img src="img/terrasse.jpg" alt="Terrasse" loading="lazy"><figcaption>La terrasse face au lac</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="videos" style="background:linear-gradient(180deg,var(--sand),var(--foam-2))">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow">En mouvement</p><h2>L’ambiance, <em>en quinze secondes</em></h2></div>
+    </div>
+    <div class="vids">
+      <div class="vid reveal"><video src="media/ambiance-jour.mp4" poster="img/piscine.jpg" autoplay muted loop playsinline preload="metadata"></video><span>La journée à la piscine</span></div>
+      <div class="vid reveal"><video src="media/ambiance-lac.mp4" poster="img/ponton.jpg" autoplay muted loop playsinline preload="metadata"></video><span>Le lac en fin de journée</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="autour">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow">Aux alentours</p><h2>Sur la route, <em>trois détours</em></h2></div>
+    </div>
+    <div class="around">
+      <a href="https://www.google.com/maps/search/?api=1&query=Sculptures+de+Laongo" target="_blank" rel="noopener" class="reveal">
+        <small>13 km</small><h4>Sculptures de Laongo</h4><p>Le site granitique et ses sculptures à ciel ouvert, sur la même route.</p>
+      </a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Parc+animalier+de+Ziniar%C3%A9" target="_blank" rel="noopener" class="reveal">
+        <small>20 km</small><h4>Parc animalier de Ziniaré</h4><p>Lions, éléphants et savane, à prolonger après une matinée au bord de l’eau.</p>
+      </a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+de+Man%C3%A9ga" target="_blank" rel="noopener" class="reveal">
+        <small>45 km</small><h4>Musée de Manéga</h4><p>Le musée de la Bendrologie, pour une journée culture et nature.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:linear-gradient(180deg,var(--foam-2),var(--sand-2))">
+  <div class="wrap">
+    <div class="sec-head reveal" style="justify-content:center;text-align:center">
+      <div><p class="eyebrow">Questions fréquentes</p><h2 style="margin-top:.4rem">Avant de venir</h2></div>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Où se trouve exactement Loumbila Beach ?</summary><p>À Loumbila, sur la route de Ziniaré (RN3), à une vingtaine de kilomètres de Ouagadougou, au bord du barrage. Comptez environ trente minutes de route depuis le centre-ville.</p></details>
+      <details><summary>Quels sont les horaires ?</summary><p>Le complexe est ouvert tous les jours de 7h à 23h. La réception de l’hôtel fonctionne 24h/24.</p></details>
+      <details><summary>Faut-il réserver pour la piscine ?</summary><p>L’accès à la piscine se règle sur place. Pour les week-ends et les groupes, il vaut mieux prévenir par WhatsApp : c’est le moment où il y a le plus de monde.</p></details>
+      <details><summary>Peut-on manger sur place ?</summary><p>Oui : restaurant et bar, en salle, en terrasse ou sous les paillotes. Un buffet est servi le week-end à midi.</p></details>
+      <details><summary>Les enfants sont-ils bien accueillis ?</summary><p>Oui. Le complexe dispose d’une aire de jeux avec structures gonflables et toboggan, et d’un espace piscine peu profond. Les enfants restent sous la surveillance des parents.</p></details>
+      <details><summary>Comment organiser un événement ?</summary><p>Envoyez le formulaire « Groupes &amp; événements » : type d’événement, date et nombre de personnes. La direction revient vers vous avec une proposition adaptée.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow">Nous joindre</p><h2>Loumbila Beach, <em>route de Ziniaré</em></h2></div>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="lead">Le plus rapide reste WhatsApp : la réception répond dans la journée, avec les disponibilités et les formules en cours.</p>
+        <div class="contacts">
+          <div class="contact-row">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4z" stroke="#0d6367" stroke-width="1.6"/><path d="M4 7l8 6 8-6" stroke="#15928f" stroke-width="1.6"/></svg>
+            <div><b>Réservations &amp; réception</b><a href="tel:+22678080193">+226 78 08 01 93</a> · <a href="https://wa.me/22678080193" target="_blank" rel="noopener">WhatsApp</a></div>
+          </div>
+          <div class="contact-row">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 3h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 014 5a2 2 0 012-2z" stroke="#0d6367" stroke-width="1.6"/></svg>
+            <div><b>Secrétariat</b><a href="tel:+22625658069">+226 25 65 80 69</a></div>
+          </div>
+          <div class="contact-row">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.6 6.2 6.8.6-5.1 4.4 1.5 6.7L12 16.6 6.2 19.9l1.5-6.7L2.6 8.8l6.8-.6z" stroke="#0d6367" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            <div><b>Direction</b><a href="tel:+22670370659">+226 70 37 06 59</a></div>
+          </div>
+          <div class="contact-row">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.3 7-11a7 7 0 10-14 0c0 4.7 7 11 7 11z" stroke="#0d6367" stroke-width="1.6"/><circle cx="12" cy="10" r="2.6" stroke="#15928f" stroke-width="1.6"/></svg>
+            <div><b>Adresse</b><span>Route de Ziniaré (RN3), Loumbila — Oubritenga, Plateau-Central</span></div>
+          </div>
+          <div class="contact-row">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0d6367" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="#15928f" stroke-width="1.6"/></svg>
+            <div><b>Horaires</b><span>Tous les jours, 7h – 23h · Réception 24h/24</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="map reveal">
+        <iframe title="Carte de Loumbila Beach" src="https://maps.google.com/maps?q=Loumbila%20Beach%2C%20Loumbila%2C%20Burkina%20Faso&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h5>Loumbila Beach</h5>
+        <p>Complexe balnéaire et hôtel au bord du barrage de Loumbila. Piscine, plage, base nautique, restaurant et hébergement, à 20 km de Ouagadougou.</p>
+      </div>
+      <div>
+        <h5>Le site</h5>
+        <p><a href="#journee">Composer ma journée</a><br><a href="#experiences">Expériences</a><br><a href="#sejour">Chambres</a><br><a href="#galerie">Galerie</a></p>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <p><a href="tel:+22678080193">+226 78 08 01 93</a><br><a href="tel:+22625658069">+226 25 65 80 69</a><br>Route de Ziniaré, Loumbila</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Loumbila Beach</span>
+      <span>Maquette de démonstration réalisée par Massoud Ouédraogo, développeur à Ouagadougou — non officielle, à valider par l’établissement.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float">
+  <a class="wa" href="https://wa.me/22678080193?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20Loumbila%20Beach." target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 2a8 8 0 013.9 15L12 20l-4-1a8 8 0 114-17zm-3.3 5.2c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.7 2 .8 2.5.7 2.9.6.5 0 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1-.6-.6-1-1.2-1.1-1.4-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5.1-.1 0-.3 0-.4l-.7-1.6c-.2-.4-.3-.4-.5-.4z"/></svg>
+  </a>
+  <a class="tel" href="tel:+22678080193" aria-label="Appeler">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 3h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 014 5a2 2 0 012-2z" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></svg>
+  </a>
+</div>
+
+<div class="lb" id="lightbox"><button aria-label="Fermer">✕</button><img alt=""></div>
+
+<script>
+(function(){
+  var d=new Date();var iso=d.toISOString().slice(0,10);
+  var dt=document.getElementById('date');if(dt){dt.min=iso;dt.value=iso;}
+  var ed=document.getElementById('evDate');if(ed){ed.min=iso;}
+  document.getElementById('year').textContent=new Date().getFullYear();
+
+  // menu
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  burger&&burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o?'true':'false');});
+  menu&&menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');});});
+  var nav=document.getElementById('nav');
+  window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>10);},{passive:true});
+
+  // reveal
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  // composeur
+  var chips=[].slice.call(document.querySelectorAll('#chips .chip'));
+  var recap=document.getElementById('recap'),send=document.getElementById('sendDay');
+  function compose(){
+    var acts=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true';}).map(function(c){return c.dataset.v;});
+    var a=document.getElementById('adultes').value, e=document.getElementById('enfants').value;
+    var date=document.getElementById('date').value, arr=document.getElementById('arrivee').value;
+    var people=a+' adulte'+(a==='1'?'':'s')+(e!=='0'?' et '+e+' enfant'+(e==='1'?'':'s'):'');
+    var txt='Bonjour, je souhaite organiser une journée à Loumbila Beach.\n'+
+      'Date : '+(date? date.split('-').reverse().join('/') : 'à préciser')+'\n'+
+      'Arrivée : '+arr+'\n'+
+      'Personnes : '+people+'\n'+
+      'Au programme : '+(acts.length? acts.join(', ') : 'à définir ensemble');
+    recap.textContent=people+(acts.length?' · '+acts.join(' · '):'');
+    send.href='https://wa.me/22678080193?text='+encodeURIComponent(txt);
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');compose();});});
+  ['adultes','enfants','date','arrivee'].forEach(function(id){var el=document.getElementById(id);el&&el.addEventListener('change',compose);});
+  compose();
+
+  // event form
+  var ef=document.getElementById('eventForm');
+  ef&&ef.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var t=document.getElementById('evType').value,dte=document.getElementById('evDate').value,n=document.getElementById('evPeople').value,nm=document.getElementById('evName').value,m=document.getElementById('evMsg').value;
+    var txt='Bonjour, je souhaite un devis pour un événement à Loumbila Beach.\nType : '+t+'\nDate : '+(dte?dte.split('-').reverse().join('/'):'à préciser')+'\nPersonnes : '+(n||'à préciser')+'\nNom : '+(nm||'-')+'\nPrécisions : '+(m||'-');
+    window.open('https://wa.me/22678080193?text='+encodeURIComponent(txt),'_blank');
+  });
+
+  // galerie filtres + lightbox
+  var g=document.getElementById('gallery'),filters=document.getElementById('filters');
+  filters&&filters.addEventListener('click',function(e){
+    var b=e.target.closest('.chip');if(!b)return;
+    filters.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+    b.setAttribute('aria-pressed','true');
+    var f=b.dataset.f;
+    g.querySelectorAll('figure').forEach(function(fig){fig.style.display=(f==='tout'||fig.dataset.cat===f)?'':'none';});
+  });
+  var lb=document.getElementById('lightbox'),lbi=lb.querySelector('img');
+  g&&g.addEventListener('click',function(e){var im=e.target.closest('figure img');if(!im)return;lbi.src=im.src;lbi.alt=im.alt;lb.classList.add('open');});
+  lb.addEventListener('click',function(){lb.classList.remove('open');lbi.src='';});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open');});
+})();
+</script>
+</body>
+</html>
